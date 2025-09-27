@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giới thiệu bản thân</title>
+    <link rel="stylesheet" type="text/css" href="styles.css">
+    <style>
+        .introduction {
+            background-color: #F3FDE8;
+            padding: 16px;
+            border-radius: 6px;
+        }
+
+        .contact {
+            background-image: url('https://www.transparenttextures.com/patterns/paper-1.png');
+            background-repeat: repeat;
+            text-align: center;
+            padding: 16px;
+            border-radius: 6px;
+        }
+
+        .contact form {
+            display: inline-block;
+            text-align: left;
+            padding: 16px;
+            border: 2px solid #de93c1ff;
+            border-radius: 6px;
+            background-color: #fff;
+        }
+
+        h1,
+        h2,
+        h3,
+        h4 {
+            font-size: 24px;
+            -webkit-text-stroke: 1px #000;
+            text-shadow: -0.5px -0.5px 0 #000, 0.5px -0.5px 0 #000,
+                -0.5px 0.5px 0 #000, 0.5px 0.5px 0 #000;
+        }
+
+        table {
+            border-collapse: collapse;
+        }
+
+        table,
+        th,
+        td {
+            border: 1px solid #000;
+        }
+
+        th,
+        td {
+            padding: 8px;
+        }
+
+        nav {
+            background-color: #d4f2f4;
+            color: #0b0848;
+            padding: 8px 12px;
+        }
+
+        nav a {
+            color: #0b0848;
+            margin-right: 12px;
+            text-decoration: none;
+            font-weight: 600;
+        }
+
+        footer {
+            background-color: #d4f2f4;
+            color: #0b0848;
+            text-align: center;
+            padding: 12px;
+            margin-top: 16px;
+        }
+    </style>
+</head>
+
+<body>
+    <nav>
+        <a href="#gioi-thieu">Giới thiệu bản thân</a>
+        <a href="#lien-he">Gửi thông tin và liên hệ</a>
+    </nav>
+    <div class="container">
+        <div class="introduction" id="gioi-thieu">
+            <h1 style="color:#CAEDFF;">Giới thiệu bản thân</h1>
+            <img src="Nguyễn_Phúc_Lộc-23520859.jpg"
+                alt="Ảnh đại diện" width="150" height="150" style="display:block;margin:0 auto;">
+            <h2 style="color:#D8B4F8;">Thông tin cơ bản</h2>
+            <ul>
+                <li>Họ và tên: Nguyễn Phúc Lộc</li>
+                <li>Ngày sinh: 19/11/2005</li>
+                <li>Nghề nghiệp: Sinh viên</li>
+            </ul>
+            <h2 style="color:#D8B4F8;">Sở thích</h2>
+            <h3 style="color:#FFC7EA;">Món ăn</h3>
+            <ul>
+                <ol>
+                    <li>Bánh ngọt</li>
+                    <li>Kem</li>
+                    <li>Tiết canh</li>
+                </ol>
+            </ul>
+            <h3 style="color:#FFC7EA;">Giải trí</h3>
+            <h4>Trò chơi
+                <ul>
+                    <li>Free Fire</li>
+                    <li>LOL</li>
+                </ul>
+            </h4>
+            <h4>Bài hát yêu thích
+                <ul>
+                    <li>Remix Thái Hoàng</li>
+                    <li>Nhạc đi bar</li>
+                </ul>
+            </h4>
+            <h2 style="color:#D8B4F8;">Mục tiêu của bản thân</h2>
+            <ul>
+                <table border="1">
+                    <tr>
+                        <th>Mục tiêu</th>
+                        <th>Thời hạn</th>
+                        <th>Hoàn thành</th>
+                    </tr>
+                    <tr>
+                        <td>Trở thành lập trình viên chuyên nghiệp</td>
+                        <td>27/09/2027</td>
+                        <td><input type="checkbox"></td>
+                    </tr>
+                    <tr>
+                        <td>Công việc lương triệu đô</td>
+                        <td>27/09/2030</td>
+                        <td><input type="checkbox"></td>
+                    </tr>
+                    <tr>
+                        <td>Phát triển kỹ năng mềm và kỹ năng chuyên môn</td>
+                        <td>27/09/2025</td>
+                        <td><input type="checkbox" checked></td>
+                    </tr>
+                </table>
+            </ul>
+        </div>
+        <div class="contact" id="lien-he">
+            <h2 style="color:#D8B4F8;">Gửi thông tin và giao lưu cùng tôi</h2>
+            <form>
+                <label for="fullname">Họ và tên:</label>
+                <input type="text" id="fullname" name="fullname"><br><br>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email"><br><br>
+
+                <label for="message">Tin nhắn:</label><br>
+                <textarea id="message" name="message" rows="4" cols="50"></textarea><br><br>
+
+                <label>Giới tính:</label><br>
+                <input type="radio" id="male" name="gender" value="Nam">
+                <label for="male">Nam</label>
+                <input type="radio" id="female" name="gender" value="Nữ">
+                <label for="female">Nữ</label><br><br>
+
+                <label>Sở thích:</label><br>
+                <input type="checkbox" id="music" name="hobbies" value="Nghe nhạc">
+                <label for="music">Nghe nhạc</label>
+                <input type="checkbox" id="gaming" name="hobbies" value="Bơi lội">
+                <label for="gaming">Bơi lội</label>
+                <input type="checkbox" id="reading" name="hobbies" value="Biển">
+                <label for="reading">Biển</label><br><br>
+
+                <label for="major">Ngành:</label>
+                <select id="major" name="major">
+                    <option value="Khoa học Máy tính">Khoa học Máy tính</option>
+                    <option value="Kỹ thuật phần mềm">Kỹ thuật phần mềm</option>
+                    <option value="Hệ thống thông tin">Hệ thống thông tin</option>
+                    <option value="Công nghệ thông tin">Công nghệ thông tin</option>
+                </select><br><br>
+
+                <input type="submit" value="Gửi">
+            </form>
+        </div>
+    </div>
+    <footer>
+        <p>@2025 23520859 Nguyễn Phúc Lộc</p>
+    </footer>
+</body>
+
+</html>

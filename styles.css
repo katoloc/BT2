@@ -1,0 +1,114 @@
+h1 {
+    color: #CAEDFF;
+}
+
+h2 {
+    color: #D8B4F8;
+}
+
+h3 {
+    color: #FFC7EA;
+}
+
+h1,
+h2,
+h3,
+h4 {
+    font-size: 24px;
+    -webkit-text-stroke: 1px #000;
+    text-shadow:
+        -0.5px -0.5px 0 #000,
+        0.5px -0.5px 0 #000,
+        -0.5px 0.5px 0 #000,
+        0.5px 0.5px 0 #000;
+}
+
+.container {
+    max-width: 960px;
+    margin: 0 auto;
+    padding: 16px;
+}
+
+.introduction {
+    background-color: #F3FDE8;
+    padding: 16px;
+    border-radius: 6px;
+}
+
+.introduction img {
+    display: block;
+    margin: 0 auto 12px;
+}
+
+.contact {
+    background-image: url('https://marketplace.canva.com/EAD2962NKnQ/2/0/1600w/canva-rainbow-gradient-pink-and-purple-virtual-background-_Tcjok-d9b4.jpg');
+    background-repeat: repeat;
+    padding: 16px;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.contact form {
+    display: inline-block;
+    text-align: left;
+    padding: 16px;
+    border: 2px solid #de93c1ff;
+    border-radius: 6px;
+    background-color: #fff;
+}
+
+.contact label {
+    display: inline-block;
+    min-width: 100px;
+    margin: 6px 0;
+}
+
+.contact input[type="text"],
+.contact input[type="email"] {
+    width: 220px;
+}
+
+.contact textarea {
+    width: 560px;
+    max-width: 100%;
+}
+
+.contact select {
+    min-width: 260px;
+}
+
+table {
+    border-collapse: collapse;
+}
+
+table,
+th,
+td {
+    border: 1px solid #000;
+}
+
+th,
+td {
+    padding: 8px;
+}
+
+nav {
+    background-color: #d4f2f4;
+    color: #0b0848;
+    padding: 8px 12px;
+}
+
+nav a {
+    color: #0b0848;
+    margin-right: 12px;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+footer {
+    background-color: #d4f2f4;
+    color: #0b0848;
+    text-align: center;
+    padding: 12px;
+    margin-top: 16px;
+}
